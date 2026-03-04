@@ -18,6 +18,8 @@ Medloc is designed to be simple for both healthcare facilities and nursing staff
 ### ⚖️ License
 This project is licensed under the MIT License. You can view the full details in our **[License File](./LICENSE)**.
 
+Why? We chose the MIT License because it is a simple and permissive open-source license that allows others to modify the code while protecting us from legal liability.
+
 ---
 <center>
   <footer>&copy; 2026 Medloc</footer>
