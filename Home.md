@@ -17,7 +17,7 @@ To connect nurses with healthcare employers via real-time availability and autom
 ## 📅 Roadmap
 - [x] Project Brief Finalized
 - [ ] MVP Development (6-9 months)
-- [ ] Beta Testing in Moncton Clinics
+- [ ] Beta Testing in Moncton Clinics, Private Clinics, and Hospitals
 ---
 <center>
   <footer>&copy; 2026 Medloc</footer>
