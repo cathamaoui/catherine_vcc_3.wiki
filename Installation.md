@@ -1,24 +1,18 @@
-# 📱 Usage Guide
+# 📥 Installation & Getting Started
 
-Medloc is designed to be simple for both healthcare facilities and nursing staff.
+Welcome to Medloc. Follow these steps to join the Moncton healthcare network.
 
-### For Clinics: Posting a Shift
-1. Log into the **Medloc Dashboard**.
-2. Click **"Post New Shift"**.
-3. Enter the date, time, and hourly rate.
-4. Hit **"Broadcast"** to alert all matching nurses in the Moncton area.
+## 📱 For Nurses
+1. **Download the App:** Search for "Medloc" on the iOS App Store or Google Play Store.
+2. **Create Account:** Click "Sign Up" and verify your phone number for 📲 SMS shift alerts.
+3. **Complete Profile:** Upload your nursing credentials and set your real-time availability.
 
-### For Nurses: Accepting a Shift
-1. You will receive an **SMS notification** when a shift matches your profile.
-2. Reply **"YES"** to the text message to instantly claim the shift.
-3. Check your **"My Shifts"** tab in the app for location details and check-in instructions.
-
----
-
-### ⚖️ License
-This project is licensed under the MIT License. You can view the full details in our **[License File](./LICENSE)**.
+## 🏥 For Healthcare Facilities
+1. **Visit the Web Portal:** Go to [medloc.ca](https://medloc.ca) to access the employer dashboard.
+2. **Registration:** Create a facility profile and link your existing scheduling system.
+3. **Verification:** Once our team verifies your clinic, you can begin posting shifts instantly.
 
 ---
-<center>
-  <footer>&copy; 2026 Medloc</footer>
-</center>
+<footer>
+  <p align="center">Medloc Platform &copy; 2026</p>
+</footer>
